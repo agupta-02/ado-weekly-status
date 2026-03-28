@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find '/c/Users/agupta/Documents/Weekly Status Report' -type f -name *.json -o -name *.txt -o -name *.py -o -name *.js -o -name *.ts)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(find 'C:/Users/agupta/Documents/Weekly Status Report' -type f \\\\\\(-name *.py -o -name *.txt -o -name *.md -o -name *.json -o -name *.yaml -o -name *.yml \\\\\\))",
+      "Bash(pip --version)",
+      "Bash(pip list:*)",
+      "Bash(cd:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from src.azure_client import AzureDevOpsClient; from config.azure_config import config; print\\(''✅ All imports successful''\\)\")",
+      "Bash(python -c \"from src.azure_client import AzureDevOpsClient; from config.azure_config import config; print\\(''All imports successful''\\)\")",
+      "Bash(python src/main.py)",
+      "Bash(sort -t: -k2 -nr)",
+      "Bash(curl -s -u \":FnG0u8lIx9Kk8jOc3H50gtPRBbiykClwEqLei33Xf1Rcf8oecZWWJQQJ99CCACAAAAAkwD3MAAASAZDO2JBn\" \"https://dev.azure.com/allegionit/Overtur%20Spec/_apis/test/runs?buildIds=216015&api-version=7.1\")",
+      "Bash(python -m json.tool)",
+      "Bash(python src/main_mobile.py)",
+      "Bash(python src/main_combined.py)"
+    ]
+  }
+}
