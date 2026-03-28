@@ -37,8 +37,8 @@ Thumbs.db
 # Logs
 *.log
 
-# Output reports (optional - comment out if you want to track reports)
-# output/*.md
+# Output reports
+output/
 
 # Claude AI session data (optional - comment out if you want to track session data)
 .claude
